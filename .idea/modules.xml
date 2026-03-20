@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Queue APP/Queue APP.iml" filepath="$PROJECT_DIR$/Queue APP/Queue APP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/week-8-program-3-queue-app-jsonnek.iml" filepath="$PROJECT_DIR$/.idea/week-8-program-3-queue-app-jsonnek.iml" />
+    </modules>
+  </component>
+</project>
